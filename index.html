@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Job Application Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="title">Job Application Tracker</h1>
+
+<div class="dashboard">
+
+<div class="card">
+<p>Total Jobs</p>
+<h2 id="totalCount">8</h2>
+</div>
+
+<div class="card">
+<p class="green">Interview</p>
+<h2 id="interviewCount" class="green">0</h2>
+</div>
+
+<div class="card">
+<p class="red">Rejected</p>
+<h2 id="rejectedCount" class="red">0</h2>
+</div>
+
+</div>
+
+<div class="jobs-header">
+
+<h2>Available Jobs</h2>
+
+<p id="jobCount">8 Jobs</p>
+
+</div>
+
+
+<div class="tabs">
+
+<button onclick="showTab('all')">All</button>
+<button onclick="showTab('interview')">Interview</button>
+<button onclick="showTab('rejected')">Rejected</button>
+
+</div>
+
+
+<div id="jobList"></div>
+
+<div id="emptyMessage" class="empty hidden">
+
+<h2><img src="jobs.png" alt=""></h2>
+<h3>No Jobs Available</h3>
+<p>Jobs will appear here when you select them</p>
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
